@@ -1,0 +1,126 @@
+header i{
+    font-size: 20px;
+}
+.item i{
+    font-size: 28px;
+}
+#Transfert{
+    color: rgb(95, 15, 171);
+    border-radius: 50%;
+    border: 11px solid rgb(231, 227, 227);
+    background-color:  rgb(231, 227, 227);
+}
+#Paiements{
+    border-radius: 50%;
+    border: 11px solid rgb(246, 246, 183);
+    background-color: rgb(246, 246, 183);
+    color: rgb(220, 152, 27);
+}
+.Telephone{
+    margin-left: 25%;
+    margin-right: 25%;
+    border: 10px solid gray;
+    width: 390px;
+    height: 780px;
+    background: white;
+}
+#fond-ecran{
+    border-radius: 50%;
+    border: 11px solid lightblue;
+    background-color: lightblue;
+    color: rgb(12, 177, 232);
+}
+#Banque{
+    border-radius: 50%;
+    border: 11px solid rgb(243, 153, 153); 
+    color: red;
+    background-color: rgb(127, 95, 95);
+}
+#Carte{
+    border-radius: 50%;
+    border: 11px solid rgb(187, 131, 240);
+    color: white;
+    background-color:  rgb(187, 131, 240);
+}
+#Cadeaux{
+    border-radius: 50%;
+    border: 11px solid rgb(160, 235, 160);
+    color: rgb(5, 190, 5);
+    background-color: rgb(160, 235, 160);
+}
+#Coffre{
+    border-radius: 50%;
+    border: 11px solid pink;
+    color: rgb(246, 8, 48);
+    background-color: pink;
+}
+#bus{
+    border-radius: 50%;
+    border: 11px solid rgb(247, 247, 162);
+    background-color:  rgb(247, 247, 162);
+    color: orange;
+}
+#Bouclier{
+    color: blueviolet;
+    font-size: 55px;
+    margin-left: 40px;
+    margin-top: 10px;
+}
+.Autorisation{
+    background-color: lightblue;
+    width: 100%;
+}
+.scanner{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 10px;
+}
+#wifi{
+    margin-left: 60%;
+}
+.menu{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 8px;
+}
+menu i{
+    margin-left: 12%;
+}
+.item{
+    width: 25%;
+}
+.fond-noir{
+    width: 100vw;
+    height: 100vh;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.transactions{
+  padding: 10px 15px;
+}
+.transaction{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid white;
+}
+
+.trans-left p{
+  font-size: 12px;
+  color: gray;
+}
+.trans-right{
+  font-weight: bold;
+  color: rgb(31, 31, 57);
+  margin-bottom: 37px;
+}
+.mascotte{
+    width: 390px;
+}
+
+
